@@ -2521,3 +2521,6 @@ h6 {
 .hero-content .process-wrapper { max-width: 1000px; margin-left: auto; margin-right: auto; text-align: left; }
 .hero-content .service-stats { max-width: 1000px; margin-left: auto; margin-right: auto; margin-bottom: 36px; }
 @media (max-width: 768px) { .hero-skill-title { font-size: 1.45rem; } }
+
+/* Contact Circle */
+.circle-figure { display: block; width: 100%; height: auto; margin: 0 auto 16px; }
