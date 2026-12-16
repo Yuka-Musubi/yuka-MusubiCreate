@@ -2572,3 +2572,18 @@ main p, main li, main dd, .info-modal p, .info-modal li { text-wrap: pretty; }
 .who-circle figcaption { font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 16px; }
 .who-circle figcaption small { display: block; font-size: 0.85rem; color: var(--accent); margin-top: 6px; }
 .who-circle img { display: block; width: 100%; height: auto; }
+
+/* 2026-12-16 セクション見出し：太ゴシックで大きく */
+.sec-label { font-size: 1.05rem; font-weight: 800; margin-bottom: 18px; }
+.sec-head,
+.sec-voice {
+    font-family: var(--font-body);
+    font-weight: 900;
+    font-size: clamp(1.75rem, 4.8vw, 2.75rem);
+    line-height: 1.55;
+    letter-spacing: 0.01em;
+}
+.sec-voice.is-voice { font-weight: 900; font-size: clamp(1.75rem, 4.8vw, 2.85rem); }
+@media (max-width: 480px) {
+    .sec-label { font-size: 0.95rem; letter-spacing: 0.18em; text-indent: 0.18em; }
+}
