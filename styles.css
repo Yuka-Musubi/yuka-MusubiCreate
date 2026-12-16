@@ -2561,3 +2561,14 @@ h6 {
     .route-step { gap: 12px; }
     .route-body { padding: 16px 18px; }
 }
+
+/* ===== 改行は文節の切れ目（<wbr>）でだけ行う ===== */
+body { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; }
+main p, main li, main dd, .info-modal p, .info-modal li { text-wrap: pretty; }
+.referral-grid.referral-grid-single { grid-template-columns: minmax(0, 720px); justify-content: center; }
+.hero-description, .sec-after, .who-lead, .booking-lead, .section-subtitle, .team-service-note, .roots-caption, .route-body p { text-wrap: balance; }
+@media (max-height: 700px) { .scroll-indicator { display: none; } }
+.who-circle { max-width: 640px; margin: 48px auto 0; text-align: center; }
+.who-circle figcaption { font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 16px; }
+.who-circle figcaption small { display: block; font-size: 0.85rem; color: var(--accent); margin-top: 6px; }
+.who-circle img { display: block; width: 100%; height: auto; }
